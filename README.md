@@ -25,9 +25,9 @@ Get-FileHash .\Quanta-VPN-1.0.2-universal.apk -Algorithm SHA256
 
 Expected SHA-256:
 ```
-f0883c6564ec061ee5c99203bdc1d2bb8e2aa88a16657a7c8d6517e6c8df709f  Quanta-VPN-1.0.2-arm64-v8a.apk
-2c897873eafef61e37a81942c539ce08fb89b038a790280d23a938f917528160  Quanta-VPN-1.0.2-armeabi-v7a.apk
-fe7d8890a1f7c498d6bafaf18bc6fc1a16476c8f709a95dfe1871e76576d3e4f  Quanta-VPN-1.0.2-universal.apk
+f558afd7d213531a9d70e4b862fba46ce70f9f4d5d16ee694a8573ec4646eb10  Quanta-VPN-1.0.2-arm64-v8a.apk
+cb400192b9d4c18d2299c7effd9972d013421d57560e63f76198a117ce62c65b  Quanta-VPN-1.0.2-armeabi-v7a.apk
+89508a45afa32c76e9e264acb2320bb7f3bcaca8588db95dcecf92404712286b  Quanta-VPN-1.0.2-universal.apk
 ```
 
 Signing certificate SHA-256:
