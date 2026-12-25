@@ -1,0 +1,3 @@
+cc298f66233c189871a74cddd84f423d8f8954576898172a2370636daf989279  Quanta-VPN-1.0.0-arm64-v8a.apk
+a079cadfcb74c6d7df5fcb58e6c38e557675e8aee1b218094b23fc3b1afd68bf  Quanta-VPN-1.0.0-armeabi-v7a.apk
+3bb22fe84a322939ad3111372e5e12ea20ec671d638b7bace4c5ae5c2a15a4a0  Quanta-VPN-1.0.0-universal.apk
