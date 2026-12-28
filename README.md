@@ -5,29 +5,29 @@ Official APK releases for Android (`space.quantanode.android`, Android 8.0+ / AP
 This repository is for **distribution, release notes, and checksum verification only**.
 The application client source code is proprietary (see [LICENSE](LICENSE) and [TRADEMARK.md](TRADEMARK.md)).
 
-## Latest Release: v1.2.2
+## Latest Release: v1.2.3
 
 Download from the **Releases** tab:
 
 | File | ABI | Notes |
 |---|---|---|
-| `Quanta-VPN-1.2.2-arm64-v8a.apk` | `arm64-v8a` | Recommended for most modern Android phones |
-| `Quanta-VPN-1.2.2-armeabi-v7a.apk` | `armeabi-v7a` | Legacy 32-bit ARM devices |
-| `Quanta-VPN-1.2.2-universal.apk` | `arm64-v8a` + `armeabi-v7a` | Universal APK (both ABIs) |
+| `Quanta-VPN-1.2.3-arm64-v8a.apk` | `arm64-v8a` | Recommended for most modern Android phones |
+| `Quanta-VPN-1.2.3-armeabi-v7a.apk` | `armeabi-v7a` | Legacy 32-bit ARM devices |
+| `Quanta-VPN-1.2.3-universal.apk` | `arm64-v8a` + `armeabi-v7a` | Universal APK (both ABIs) |
 | `SHA256SUMS.txt` | — | SHA-256 checksums for all APKs |
 
 ### Verify Checksum (PowerShell)
 ```powershell
-Get-FileHash .\Quanta-VPN-1.2.2-arm64-v8a.apk -Algorithm SHA256
-Get-FileHash .\Quanta-VPN-1.2.2-armeabi-v7a.apk -Algorithm SHA256
-Get-FileHash .\Quanta-VPN-1.2.2-universal.apk -Algorithm SHA256
+Get-FileHash .\Quanta-VPN-1.2.3-arm64-v8a.apk -Algorithm SHA256
+Get-FileHash .\Quanta-VPN-1.2.3-armeabi-v7a.apk -Algorithm SHA256
+Get-FileHash .\Quanta-VPN-1.2.3-universal.apk -Algorithm SHA256
 ```
 
 Expected SHA-256:
 ```
-4d40ecd52f6298fc4fce5dfb37945663e5e18a3406f7cbc1d988e3445ef6e14f  Quanta-VPN-1.2.2-arm64-v8a.apk
-b88b18d5eefa47111d7efb29417bb9b4ccbcf4f67a8b25bff9eedda888ee3d33  Quanta-VPN-1.2.2-armeabi-v7a.apk
-8350f8716add536dbcc099a7029555aed5fccb99915ffe447308954acfbfb111  Quanta-VPN-1.2.2-universal.apk
+12a4a0dcc2087b5b6a053ad2942d61bf8573f164af07ff05fe11f634c41a569d  Quanta-VPN-1.2.3-arm64-v8a.apk
+9421a55063d800a5880e9ca762ca49b416c770cf8a8150de836c5a49cc090449  Quanta-VPN-1.2.3-armeabi-v7a.apk
+2b55cedc166cbff743d6c5ea220043c6c283f87858377741e95d76f1fcfb4cf6  Quanta-VPN-1.2.3-universal.apk
 ```
 
 Signing certificate SHA-256:
